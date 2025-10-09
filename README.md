@@ -15,7 +15,7 @@ The **CoffeeOrder Project** aimed to understand sales performance across differe
 
 ---
 
-## indings & Insights
+## Findings & Insights
 
 ### **1. Total Revenue**
 - **Total Sales:** \$45,134.26 USD  

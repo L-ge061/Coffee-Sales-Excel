@@ -1,4 +1,4 @@
-# ☕ CoffeeOrder Project
+# CoffeeOrder Project
 
 ## Overview
 The **CoffeeOrder Project** is an Excel based data analysis and dashboard project designed to uncover key sales trends and customer insights within a coffee business.  
